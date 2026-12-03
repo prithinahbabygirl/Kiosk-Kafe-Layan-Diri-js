@@ -1,0 +1,12 @@
+body{
+    background-color: azure;
+    color: #000;
+}
+
+.menu-list , .form-group, .container{
+    position: relative;
+    background-color:aliceblue;
+    border-radius: 20px;
+    border: 15px;
+}
+
